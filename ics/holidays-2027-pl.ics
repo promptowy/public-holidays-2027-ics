@@ -1,0 +1,90 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Almanario//Public Holidays 2027 PL//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Public Holidays 2027 (PL) - Almanario
+BEGIN:VEVENT
+UID:almanario-2027-pl-20270101@almanario.com
+DTSTART;VALUE=DATE:20270101
+SUMMARY:Nowy Rok
+URL:https://almanario.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:almanario-2027-pl-20270106@almanario.com
+DTSTART;VALUE=DATE:20270106
+SUMMARY:Święto Trzech Króli
+URL:https://almanario.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:almanario-2027-pl-20270328@almanario.com
+DTSTART;VALUE=DATE:20270328
+SUMMARY:Wielkanoc
+URL:https://almanario.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:almanario-2027-pl-20270329@almanario.com
+DTSTART;VALUE=DATE:20270329
+SUMMARY:Poniedziałek Wielkanocny
+URL:https://almanario.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:almanario-2027-pl-20270501@almanario.com
+DTSTART;VALUE=DATE:20270501
+SUMMARY:Święto Pracy
+URL:https://almanario.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:almanario-2027-pl-20270503@almanario.com
+DTSTART;VALUE=DATE:20270503
+SUMMARY:Święto Konstytucji 3 Maja
+URL:https://almanario.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:almanario-2027-pl-20270516@almanario.com
+DTSTART;VALUE=DATE:20270516
+SUMMARY:Zielone Świątki
+URL:https://almanario.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:almanario-2027-pl-20270527@almanario.com
+DTSTART;VALUE=DATE:20270527
+SUMMARY:Boże Ciało
+URL:https://almanario.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:almanario-2027-pl-20270815@almanario.com
+DTSTART;VALUE=DATE:20270815
+SUMMARY:Wniebowzięcie NMP
+URL:https://almanario.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:almanario-2027-pl-20271101@almanario.com
+DTSTART;VALUE=DATE:20271101
+SUMMARY:Wszystkich Świętych
+URL:https://almanario.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:almanario-2027-pl-20271111@almanario.com
+DTSTART;VALUE=DATE:20271111
+SUMMARY:Narodowe Święto Niepodległości
+URL:https://almanario.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:almanario-2027-pl-20271224@almanario.com
+DTSTART;VALUE=DATE:20271224
+SUMMARY:Wigilia Bożego Narodzenia
+URL:https://almanario.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:almanario-2027-pl-20271225@almanario.com
+DTSTART;VALUE=DATE:20271225
+SUMMARY:Boże Narodzenie (1. dzień)
+URL:https://almanario.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:almanario-2027-pl-20271226@almanario.com
+DTSTART;VALUE=DATE:20271226
+SUMMARY:Boże Narodzenie (2. dzień)
+URL:https://almanario.com/
+END:VEVENT
+END:VCALENDAR

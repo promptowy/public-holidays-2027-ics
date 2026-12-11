@@ -1,0 +1,60 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Almanario//Public Holidays 2027 DE//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Public Holidays 2027 (DE) - Almanario
+BEGIN:VEVENT
+UID:almanario-2027-de-20270101@almanario.com
+DTSTART;VALUE=DATE:20270101
+SUMMARY:Neujahr
+URL:https://almanario.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:almanario-2027-de-20270326@almanario.com
+DTSTART;VALUE=DATE:20270326
+SUMMARY:Karfreitag
+URL:https://almanario.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:almanario-2027-de-20270329@almanario.com
+DTSTART;VALUE=DATE:20270329
+SUMMARY:Ostermontag
+URL:https://almanario.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:almanario-2027-de-20270501@almanario.com
+DTSTART;VALUE=DATE:20270501
+SUMMARY:Tag der Arbeit
+URL:https://almanario.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:almanario-2027-de-20270506@almanario.com
+DTSTART;VALUE=DATE:20270506
+SUMMARY:Christi Himmelfahrt
+URL:https://almanario.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:almanario-2027-de-20270517@almanario.com
+DTSTART;VALUE=DATE:20270517
+SUMMARY:Pfingstmontag
+URL:https://almanario.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:almanario-2027-de-20271003@almanario.com
+DTSTART;VALUE=DATE:20271003
+SUMMARY:Tag der Deutschen Einheit
+URL:https://almanario.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:almanario-2027-de-20271225@almanario.com
+DTSTART;VALUE=DATE:20271225
+SUMMARY:1. Weihnachtstag
+URL:https://almanario.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:almanario-2027-de-20271226@almanario.com
+DTSTART;VALUE=DATE:20271226
+SUMMARY:2. Weihnachtstag
+URL:https://almanario.com/
+END:VEVENT
+END:VCALENDAR

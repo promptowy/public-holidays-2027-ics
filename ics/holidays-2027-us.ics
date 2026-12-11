@@ -1,0 +1,72 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Almanario//Public Holidays 2027 US//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Public Holidays 2027 (US) - Almanario
+BEGIN:VEVENT
+UID:almanario-2027-us-20270101@almanario.com
+DTSTART;VALUE=DATE:20270101
+SUMMARY:New Year's Day
+URL:https://almanario.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:almanario-2027-us-20270118@almanario.com
+DTSTART;VALUE=DATE:20270118
+SUMMARY:Martin Luther King Jr. Day
+URL:https://almanario.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:almanario-2027-us-20270215@almanario.com
+DTSTART;VALUE=DATE:20270215
+SUMMARY:Presidents' Day
+URL:https://almanario.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:almanario-2027-us-20270531@almanario.com
+DTSTART;VALUE=DATE:20270531
+SUMMARY:Memorial Day
+URL:https://almanario.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:almanario-2027-us-20270618@almanario.com
+DTSTART;VALUE=DATE:20270618
+SUMMARY:Juneteenth (Observed)
+URL:https://almanario.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:almanario-2027-us-20270705@almanario.com
+DTSTART;VALUE=DATE:20270705
+SUMMARY:Independence Day (Observed)
+URL:https://almanario.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:almanario-2027-us-20270906@almanario.com
+DTSTART;VALUE=DATE:20270906
+SUMMARY:Labor Day
+URL:https://almanario.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:almanario-2027-us-20271011@almanario.com
+DTSTART;VALUE=DATE:20271011
+SUMMARY:Columbus Day / Indigenous Peoples' Day
+URL:https://almanario.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:almanario-2027-us-20271111@almanario.com
+DTSTART;VALUE=DATE:20271111
+SUMMARY:Veterans Day
+URL:https://almanario.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:almanario-2027-us-20271125@almanario.com
+DTSTART;VALUE=DATE:20271125
+SUMMARY:Thanksgiving Day
+URL:https://almanario.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:almanario-2027-us-20271224@almanario.com
+DTSTART;VALUE=DATE:20271224
+SUMMARY:Christmas Day (Observed)
+URL:https://almanario.com/
+END:VEVENT
+END:VCALENDAR
